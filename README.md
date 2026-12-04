@@ -59,7 +59,7 @@ A `robots.txt` exclusion is a crawler instruction; it is not an access-control m
 
 #### Evidence E-01 — Patient portal
 
-![Mediroza patient portal showing listed laboratory reports](evidence/E-01_patient-portal.png)
+![Mediroza patient portal showing listed laboratory reports](Screenshot_2026-12-04_16_10_06.png)
 
 #### Evidence E-02 — robots.txt retrieved with curl
 
