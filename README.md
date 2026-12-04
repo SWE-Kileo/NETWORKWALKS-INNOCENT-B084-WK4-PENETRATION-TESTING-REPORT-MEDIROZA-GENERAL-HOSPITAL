@@ -61,13 +61,6 @@ A `robots.txt` exclusion is a crawler instruction; it is not an access-control m
 
 ![Mediroza patient portal showing listed laboratory reports](Screenshot_2026-12-04_16_10_06.png)
 
-#### Evidence E-02 — robots.txt retrieved with curl
-
-![curl output displaying robots.txt directives](evidence/E-02_robots-txt-curl.png)
-
-#### Evidence E-03 — robots.txt viewed in the browser
-
-![Browser view of the public robots.txt file](evidence/E-03_robots-txt-browser.png)
 
 ### 3.2 Milestone 2 — PDF Metadata Inspection
 
