@@ -97,10 +97,6 @@ ExifTool reports file properties and metadata. The screenshots supplied here do 
 
 The comment in `report3.pdf` is significant because it refers to a legacy database-backup location.
 
-#### Evidence E-05 — report3.pdf metadata
-
-![ExifTool metadata output for report3.pdf](evidence/E-05_report3-pdf-metadata.png)
-
 ### 3.3 Milestone 3 — Further Data Exposure Investigation
 
 The project brief directs the tester to investigate clues in the retrieved files and their properties that may lead to further server-side data exposure, specifically employee salary and shareholder information.
@@ -140,7 +136,7 @@ The screenshots show the path disclosure and metadata clue. They do not show the
 
 This README is based on the Networkwalks project brief, the screenshots supplied for the exercise, and the accompanying database-tables document.
 
-The screenshots directly evidence the `robots.txt` disclosure, patient portal listing, and PDF metadata inspection. They do not show the full authentication-testing process, successful password recovery for all three PDFs, direct access to `/old/`, the SQL database retrieval command, or the complete extraction path for the staff and shareholder records. No additional exploitation steps or results have been assumed.
+The screenshots directly evidence the patient portal listing, and PDF metadata inspection. They do not show the full authentication-testing process, successful password recovery for all three PDFs, direct access to `/old/`, the SQL database retrieval command, or the complete extraction path for the staff and shareholder records. No additional exploitation steps or results have been assumed.
 
 The database backup described in the supplied document is dated 27 August 2019. Its records are treated as historical training data, not verified current hospital information. Direct personal identifiers such as national identification numbers and phone numbers are not reproduced in this public-facing README.
 
@@ -150,25 +146,10 @@ The Week 4 assessment identified information-disclosure concerns in the Mediroza
 
 The combination of the `/old/` path and the PDF metadata comment demonstrates how seemingly minor information disclosures can be correlated during reconnaissance. Sensitive patient, HR, and shareholder information should be protected through strong server-side access controls, secure backup storage, and careful handling of document metadata.
 
-## 8. Project Files
-
-```text
-Mediroza_Week4_GitHub/
-├── README.md
-└── evidence/
-    ├── E-01_patient-portal.png
-    ├── E-02_robots-txt-curl.png
-    ├── E-03_robots-txt-browser.png
-    ├── E-04_report2-pdf-metadata.png
-    └── E-05_report3-pdf-metadata.png
-```
-
 ## Author
 
-**Ibrahim Abimbola Bello**  
+**Innocent Kileo**  
 Cybersecurity Internship — Networkwalks | Batch B084  
-LinkedIn: [Ibrahim Abimbola Bello](https://www.linkedin.com/in/bello-ibrahim-a42995441/)
-GitHub: https://github.com/ib0047267-alt
 
 ---
 
