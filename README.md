@@ -33,6 +33,8 @@ The assessment followed the scope and rules in the Networkwalks Week 4 project b
 | Web browser | Viewed the patient portal and public `robots.txt` page |
 | ExifTool | Extracted metadata from downloaded PDF reports |
 | Supplied database tables DOCX | Source for the staff and shareholder tables included with the lab |
+| Networkwalks Hash Calculator | For calculating PDF hash key |
+| Networkwalks Password Cracker | PDF password breaker 
 
 ## 3. Activities Performed and Evidence
 
