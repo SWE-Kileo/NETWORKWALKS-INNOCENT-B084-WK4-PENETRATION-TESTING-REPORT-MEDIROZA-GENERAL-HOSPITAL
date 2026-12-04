@@ -79,9 +79,9 @@ ExifTool reports file properties and metadata. The screenshots supplied here do 
 | Title | Pathology Report - P. Reddy |
 | Page count | 1 |
 
-#### Evidence E-04 — report2.pdf metadata
+#### Evidence E-04 — report1.pdf metadata
 
-![ExifTool metadata output for report2.pdf](evidence/E-04_report2-pdf-metadata.png)
+![ExifTool metadata output for report2.pdf](Screenshot_2026-12-04_16_52_16.png)
 
 #### Metadata observed in report3.pdf
 
