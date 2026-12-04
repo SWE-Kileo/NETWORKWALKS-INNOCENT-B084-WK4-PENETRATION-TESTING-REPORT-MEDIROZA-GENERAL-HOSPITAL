@@ -12,16 +12,6 @@
 
 This project documents a Week 4 black-box penetration-testing exercise against the Mediroza General Hospital training environment. The project brief defined four milestones: identifying and retrieving three confidential patient laboratory-report PDFs; analysing the PDFs and recovering their contents; investigating possible exposure of employee salary and shareholder information; and preparing a professional penetration-testing report.
 
-The supplied evidence shows that:
-
-- The public `robots.txt` file lists `/patient/`, `/staff/`, and `/old/`.
-- The patient portal page at `/patient/portal.php` displays a list of laboratory reports and related report information.
-- ExifTool output for two PDF reports exposes document metadata, including the CMS and report-generation module.
-- The metadata comment in `report3.pdf` states that a database backup was moved to `/old` before a site migration.
-- The accompanying database-tables document contains 30 staff records and 10 shareholder records.
-
-The screenshots directly support the observations above. They do **not** independently show the complete password-recovery process for all three PDFs or the exact server-side process used to retrieve the database backup. Those steps are not claimed as screenshot-verified in this README.
-
 ## 2. Scope and Methodology
 
 The assessment followed the scope and rules in the Networkwalks Week 4 project brief.
